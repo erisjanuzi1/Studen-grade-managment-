@@ -1,4 +1,5 @@
 #include "student.h"
+#include <limits>
 
 int main() {
     int opsioni;
@@ -14,7 +15,19 @@ int main() {
         cout << "5. Fshi student\n";
         cout << "0. Dil nga programi\n";
         cout << "Zgjidh opsionin: ";
-        cin >> opsioni;
+
+        if (!(cin >> opsioni)) {
+            if (cin.eof()) {
+                return 0;
+            }
+
+            cin.clear();
+            cin.ignore(numeric_limits<streamsize>::max(), '\n');
+
+            cout << "Gabim! Shkruani nje numer.\n";
+            opsioni = -1;
+            continue;
+        }
 
         switch (opsioni) {
             case 1:
