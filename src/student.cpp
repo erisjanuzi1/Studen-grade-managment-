@@ -47,8 +47,18 @@ int kerkoStudent(int id) {
     return -1;
 }
 
-void llogaritMesataren() {
-    // Per implementim
+double llogaritMesataren() {
+    if (numriStudenteve == 0) {
+        return -1;
+    }
+
+    double shuma = 0;
+
+    for (int i = 0; i < numriStudenteve; i++) {
+        shuma += studentet[i].nota;
+    }
+
+    return shuma / numriStudenteve;
 }
 
 void fshiStudent() {
