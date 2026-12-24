@@ -1,4 +1,4 @@
-# Studen-grade-managment-
+# Student-Grade-Management
 Sistemi per menaxhimin e notave te studenteve -Projekti 4 
 # Sistemi per menaxhimin e notave
 
