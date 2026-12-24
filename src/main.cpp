@@ -1,4 +1,4 @@
-#include "student.h"
+#include "../include/student.h"
 #include <limits>
 
 int main() {
@@ -30,15 +30,43 @@ int main() {
         }
 
         switch (opsioni) {
-            case 1:
-                shtoStudent();
+            case 1: {
+                int id;
+                string emri, mbiemri;
+                double nota;
+
+                cout << "ID: ";
+                cin >> id;
+                cout << "Emri: ";
+                cin >> emri;
+                cout << "Mbiemri: ";
+                cin >> mbiemri;
+                cout << "Nota: ";
+                cin >> nota;
+
+                if (cin && shtoStudent(id, emri, mbiemri, nota)) {
+                    cout << "Studenti u shtua.\n";
+                } else {
+                    cout << "Gabim! Studenti nuk u shtua.\n";
+                }
                 break;
+            }
             case 2:
                 shfaqStudentet();
                 break;
-            case 3:
-                kerkoStudent();
+            case 3: {
+                int id;
+
+                cout << "ID: ";
+                cin >> id;
+
+                if (cin && kerkoStudent(id) != -1) {
+                    cout << "Studenti u gjet.\n";
+                } else {
+                    cout << "Studenti nuk u gjet.\n";
+                }
                 break;
+            }
             case 4:
                 llogaritMesataren();
                 break;
