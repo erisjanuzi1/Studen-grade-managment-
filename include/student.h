@@ -1,8 +1,12 @@
 #ifndef STUDENT_H
 #define STUDENT_H
-
 #include <iostream>
 #include <string>
+
+#define MADHESIA_E_LISTES 100
+#define NOTA_MINIMALE 5
+#define NOTA_MAXIMALE 10
+
 using namespace std;
 
 struct Student {
@@ -12,9 +16,9 @@ struct Student {
     double nota;
 };
 
-void shtoStudent();
+bool shtoStudent(int id, string emri, string mbiemri, double nota);
+int kerkoStudent(int id);
 void shfaqStudentet();
-void kerkoStudent();
 void llogaritMesataren();
 void fshiStudent();
 
