@@ -77,9 +77,19 @@ int main() {
                 }
                 break;
             }
-            case 5:
-                fshiStudent();
+            case 5: {
+                int id;
+
+                cout << "ID: ";
+                cin >> id;
+
+                if (cin && fshiStudent(id)) {
+                    cout << "Studenti u fshi.\n";
+                } else {
+                    cout << "Gabim! Studenti nuk u fshi.\n";
+                }
                 break;
+            }
             case 0:
                 cout << "Programi perfundoi.\n";
                 break;

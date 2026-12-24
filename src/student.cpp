@@ -61,6 +61,17 @@ double llogaritMesataren() {
     return shuma / numriStudenteve;
 }
 
-void fshiStudent() {
-    // Per implementim
+bool fshiStudent(int id) {
+    int pozita = kerkoStudent(id);
+
+    if (pozita == -1) {
+        return false;
+    }
+
+    for (int i = pozita; i < numriStudenteve - 1; i++) {
+        studentet[i] = studentet[i + 1];
+    }
+
+    numriStudenteve--;
+    return true;
 }

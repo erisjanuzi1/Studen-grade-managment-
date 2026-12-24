@@ -20,6 +20,6 @@ bool shtoStudent(int id, string emri, string mbiemri, double nota);
 int kerkoStudent(int id);
 void shfaqStudentet();
 double llogaritMesataren();
-void fshiStudent();
+bool fshiStudent(int id);
 
 #endif
