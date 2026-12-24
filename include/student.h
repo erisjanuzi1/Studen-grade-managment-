@@ -19,7 +19,7 @@ struct Student {
 bool shtoStudent(int id, string emri, string mbiemri, double nota);
 int kerkoStudent(int id);
 void shfaqStudentet();
-void llogaritMesataren();
+double llogaritMesataren();
 void fshiStudent();
 
 #endif

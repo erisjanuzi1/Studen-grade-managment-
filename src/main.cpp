@@ -67,9 +67,16 @@ int main() {
                 }
                 break;
             }
-            case 4:
-                llogaritMesataren();
+            case 4: {
+                double mesatarja = llogaritMesataren();
+
+                if (mesatarja != -1) {
+                    cout << "Mesatarja e notave: " << mesatarja << endl;
+                } else {
+                    cout << "Nuk ka studente te regjistruar.\n";
+                }
                 break;
+            }
             case 5:
                 fshiStudent();
                 break;
